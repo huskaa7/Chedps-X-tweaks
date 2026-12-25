@@ -53,8 +53,37 @@ Designed for universal compatibility across **Snapdragon / Adreno**, **MediaTek 
 
 ## Preview
 
+### Dashboard & About
 <p align="center">
-  <img src="modules_preview.png" alt="ChedpsXTweaks Non-Root Modules" width="280" />
+  <img src="screenshots/01_dashboard_top.png" alt="Dashboard Status & Shizuku" width="210" />
+  <img src="screenshots/02_dashboard_telemetry.png" alt="Live Hardware Telemetry & Quick Tools" width="210" />
+  <img src="screenshots/13_about_screen.png" alt="About ChedpsXTweaks v1.0.1" width="210" />
+</p>
+
+### Tweaks (Non-Root vs Root) & Non-Root Modules
+<p align="center">
+  <img src="screenshots/03_non_root_tweaks.png" alt="Non-Root Tweaks (35)" width="210" />
+  <img src="screenshots/04_root_tweaks.png" alt="Root Tweaks (15)" width="210" />
+  <img src="modules_preview.png" alt="Non-Root Modules" width="210" />
+</p>
+
+### Pro Tuning Suite (76 Controls)
+<p align="center">
+  <img src="screenshots/05_suite_all_root.png" alt="Pro Tuning Suite - All & Root Controls" width="210" />
+  <img src="screenshots/06_suite_non_root.png" alt="Pro Tuning Suite - Non-Root & Shizuku" width="210" />
+  <img src="screenshots/07_suite_refresh_rate.png" alt="Refresh Rate Lock Selector" width="210" />
+</p>
+
+### Terminal Engine & Remote Status
+<p align="center">
+  <img src="screenshots/08_terminal_running.png" alt="Terminal Execution Running" width="190" />
+  <img src="screenshots/09_terminal_optimize_success.png" alt="Optimize Gaming Success" width="190" />
+  <img src="screenshots/10_terminal_action_required.png" alt="Action Required Status" width="190" />
+  <img src="screenshots/11_terminal_unsupported.png" alt="Unsupported Status" width="190" />
+</p>
+
+<p align="center">
+  <img src="screenshots/12_maintenance_mode.png" alt="Maintenance Mode Screen" width="210" />
 </p>
 
 ---
