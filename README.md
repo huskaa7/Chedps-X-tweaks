@@ -1,0 +1,94 @@
+<div align="center">
+  <img src="logo.png" alt="ChedpsXTweaks Logo" width="140" />
+
+  <h1>ChedpsXTweaks</h1>
+  <p><strong>Universal Android Gaming Optimization APK (Non-Root + Optional Shizuku + Optional Root)</strong></p>
+
+  <p>
+    <img src="https://img.shields.io/badge/Version-1.0.1-22c55e?style=for-the-badge" alt="Version 1.0.1" />
+    <img src="https://img.shields.io/badge/Android-7.0%20%E2%80%93%2017-16a34a?style=for-the-badge&logo=android&logoColor=white" alt="Android 7.0 to 17" />
+    <img src="https://img.shields.io/badge/Root-Optional-1f6b3b?style=for-the-badge" alt="Root Optional" />
+    <img src="https://img.shields.io/badge/Size-2.4%20MB-0a0c0e?style=for-the-badge" alt="APK Size 2.4 MB" />
+  </p>
+
+  <p>
+    <a href="https://github.com/huskaa7/Chedps-X-tweaks/releases/latest">
+      <img src="https://img.shields.io/badge/Download_APK-v1.0.1-22c55e?style=for-the-badge&logo=android&logoColor=white" alt="Download ChedpsXTweaks v1.0.1" />
+    </a>
+  </p>
+</div>
+
+---
+
+## Overview
+
+**ChedpsXTweaks** is a standalone Kotlin + Jetpack Compose Android gaming optimization utility developed by **chedps**. It works immediately on non-root phones and optionally scales up with **Shizuku** or **Root** (Magisk, KernelSU, APatch) — all inside a single lightweight APK (`2.4 MB`) with dark/green Material 3 cards and a real-time terminal execution view.
+
+Designed for universal compatibility across **Snapdragon / Adreno**, **MediaTek / Mali / Immortalis**, **Samsung Exynos / Xclipse**, **Google Tensor**, **Unisoc**, and **Kirin** chipsets on **Android 7.0 – 17** (`minSdk 24`, `targetSdk 36`).
+
+---
+
+## Key Features
+
+- **Main Dashboard:** Live device model, Android version/API, RAM, CPU/SoC, GPU/Vulkan, battery temperature, active & max refresh rate, Root & Shizuku status badges, readiness score, **`OPTIMIZE GAMING`**, and quick tools.
+- **50 Categorized Tweaks (Strictly Separated):**
+  - **Non-Root (`35` Tweaks):** Performance (`#1–#10`), Display & FPS (`#11–#18`), Gaming & System (`#19–#25`), Network (`#26–#29`), Gaming Compatibility (`#30`), and Lag Fixer (`#31–#35`).
+  - **Root (`15` Tweaks, Separate Tab `#36–#50`):** Universal sysfs discovery (`policy*` + `cpu*`, KGSL, GED, Mali/Immortalis/Xclipse devfreq, Exynos GPU, `stune`/`uclamp`) with automatic backup/restore and Android Fixed Performance Mode fallback.
+- **Pro Tuning Suite (`76` Controls across `7` Sections):** Clearly tagged **Non-Root / Shizuku** vs **Root**:
+  1. System Tweaks
+  2. RAM & VM Tweaks (incl. ZRAM 4/8/12/16/24 GB, Swappiness, VFS Cache, Trim Caches)
+  3. I/O & Storage Tweaks (Queue Depth, Read-Ahead, I/O Scheduler, UFS/KGSL Governors, Bg-Dexopt, Fstrim)
+  4. GPU & Display Tweaks (GPU Perf Lock/Max Freq, Vulkan/SkiaGL, 60/90/120/144 Hz, 1080p, Reset Display)
+  5. CPU Tweaks (performance/schedutil, Max/Stock profiles, All Cores Online, Deep Idle control)
+  6. Network Tweaks (TCP Stack Tune, Wi-Fi Power Save Off, Background Scan Off, Private DNS Cloudflare, Flush DNS, Clear ARP)
+  7. Battery & Thermal Tweaks (Powersave, Aggressive Doze, Charge Limit, Thermal On/Off, Game Mode ON/OFF, Touch Boost, Full Revert Rescue)
+- **Non-Root Modules (`Modules` tab):** 5 built-in optimization packs plus `.cxmod` / `.json` / `.zip` SAF module import/flasher with strict allowlist preview, backup, and restore.
+- **Top 20 Games Optimizer:** Compatibility checks and quick Game Mode / Root priority actions for PUBG Mobile, Call of Duty: Mobile, Free Fire / MAX, Mobile Legends, Genshin Impact, Roblox, Brawl Stars, EA Sports FC Mobile, eFootball, Honor of Kings, Warzone Mobile, Asphalt Legends Unite, Minecraft, Clash Royale, Blood Strike, Arena Breakout, Standoff 2, Delta Force, Fortnite, and Wild Rift.
+- **Progressive Terminal Execution Engine:** Real step-by-step logs with exact status codes (`[ SUCCESS ]`, `[ ACTION REQUIRED ]`, `[ UNSUPPORTED ]`, `[ FAILED ]`, `[ CANCELLED ]`), progress bar, Cancel, Open Settings, and Return to Dashboard.
+- **Live Output & Diagnostics:** Real-time FPS/Hz, RAM, thermal, battery, CPU/GPU telemetry, Touch Response Hz test, Ping & multi-round Network Stability test, and cancellable CPU/memory/frame-pacing benchmark.
+- **7 World Languages:** Instant switching across **English**, **中文**, **हिन्दी**, **Español**, **العربية (RTL)**, **Français**, and **Português**.
+- **Online Presence & Notice Inbox:** Requires an active internet connection for live announcements, update checks, and developer notices.
+
+---
+
+## Preview
+
+<p align="center">
+  <img src="modules_preview.png" alt="ChedpsXTweaks Non-Root Modules" width="280" />
+</p>
+
+---
+
+## Package Info & Verification
+
+| Field | Value |
+| :--- | :--- |
+| **App Name** | ChedpsXTweaks |
+| **Developer** | `chedps` |
+| **Package ID** | `com.chedps.xtweaks` |
+| **Version** | `1.0.1` (`versionCode: 101`) |
+| **Minimum Android** | Android 7.0 (`API 24`) |
+| **Target SDK** | `API 36` (Android 7 – 17 compatible) |
+| **APK Signing** | Verified APK Signature Scheme v2 |
+| **APK Size** | ~2.4 MB |
+| **SHA-256** | `8f96ac7268ceee5509635612a467fd4d745b7c29e8c38e3ac7c53dd1e2dbbed6` |
+
+---
+
+## Installation
+
+1. Download **`ChedpsXTweaks-v1.0.1.apk`** from the [Releases](https://github.com/huskaa7/Chedps-X-tweaks/releases/latest) page.
+2. Enable **Install unknown apps** if prompted by Android.
+3. Install and open **ChedpsXTweaks** with an active internet connection.
+4. *(Optional)* Authorize **Shizuku** for 1-tap system-level non-root controls, or grant **Root** for the dedicated `Root (15)` tab and Root controls in `Suite`.
+
+---
+
+## Developer Links
+
+- **GitHub:** https://github.com/huskaa7
+- **TikTok:** https://tiktok.com/@chedps
+- **Telegram:** https://t.me/chedps1
+- **YouTube:** https://youtube.com/@chedps
+
+<p align="center"><sub>Built by <strong>chedps</strong> • ChedpsXTweaks v1.0.1</sub></p>
